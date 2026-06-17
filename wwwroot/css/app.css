@@ -1675,3 +1675,68 @@ code {
 
     .footer-inner { flex-direction: column; gap: 0.25rem; }
 }
+
+/* =====================================================
+   Mobile — Supplemental (≤ 700 px)
+   ===================================================== */
+@media (max-width: 700px) {
+    /* Header: social icons are in the mobile nav, hide from header */
+    .social-links          { display: none; }
+    .header-inner          { padding: 0 1rem; }
+    .brand                 { letter-spacing: 0.18em; }
+
+    /* Section containers */
+    .section-container     { padding: 2rem 1rem; }
+
+    /* Home page: remove fixed viewport height so content can scroll */
+    .home-page             { height: auto; min-height: calc(100vh - 64px); }
+    .home-page .hero       { flex: none; display: block; padding: 1.5rem 1rem 1rem; }
+    .home-page .home-about { padding: 0 1rem 1.5rem; }
+
+    /* Cards: reduce internal padding */
+    .about-card            { padding: 1.25rem; }
+    .timeline-card         { padding: 1.25rem; }
+    .gamedev-card          { padding: 1.25rem; }
+    .gamedev-title         { font-size: 1.5rem; }
+    .hireme-contact-inner  { padding: 2rem 1.25rem; }
+    .hireme-contact-heading { font-size: 1.6rem; }
+    .hireme-package        { padding: 1.25rem; }
+
+    /* GameDev / Portfolio feature grid → single column */
+    .gamedev-sections      { grid-template-columns: 1fr; }
+
+    /* HireMe: stack package name above price */
+    .hireme-package-header { flex-direction: column; gap: 0.5rem; }
+
+    /* Stripe note: stack badge above text */
+    .hireme-stripe-note    { flex-direction: column; gap: 0.5rem; }
+
+    /* Edu card */
+    .edu-card              { padding: 1.25rem; gap: 0.75rem; }
+
+    /* Footer */
+    .site-footer           { margin-top: 3rem; }
+}
+
+/* =====================================================
+   Mobile — Small phones (≤ 480 px)
+   ===================================================== */
+@media (max-width: 480px) {
+    /* Stack hero photo above name on narrow screens */
+    .hero-identity         { flex-direction: column; gap: 0.75rem; align-items: flex-start; }
+    .hero-photo            { width: 72px; height: 72px; }
+
+    /* Scale hero name down so it fits without overflow */
+    .hero-name             { font-size: clamp(1.9rem, 9vw, 2.5rem); }
+
+    /* Non-home hero: tighter top/bottom padding */
+    .hero                  { padding: 3rem 1rem 2rem; }
+
+    /* Home page adjustments */
+    .home-page .hero       { padding: 1.25rem 1rem 0.75rem; }
+    .home-page .home-about { padding: 0 1rem 1rem; }
+    .home-page .about-card { padding: 1rem; }
+
+    /* Footer */
+    .site-footer           { padding: 1.25rem 1rem 1rem; }
+}
