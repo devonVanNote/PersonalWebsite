@@ -12,7 +12,8 @@
       "PowerShell(node --version 2>$null)",
       "PowerShell(npx playwright --version 2>$null)",
       "WebFetch(domain:www.color-hex.com)",
-      "Bash(curl -sL \"https://www.color-hex.com/color-palette/33555\" -A \"Mozilla/5.0\")"
+      "Bash(curl -sL \"https://www.color-hex.com/color-palette/33555\" -A \"Mozilla/5.0\")",
+      "WebFetch(domain:darnallfirm.com)"
     ]
   }
 }
