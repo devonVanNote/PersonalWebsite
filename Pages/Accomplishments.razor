@@ -3,7 +3,6 @@
 <PageTitle>Accomplishments &mdash; Devon VanNote</PageTitle>
 
 <section class="section-container">
-    <h2 class="section-title">Accomplishments</h2>
 
     <div class="accomplishments-grid">
 
@@ -27,7 +26,7 @@
                 <h3>Team Happiness Score 8&nbsp;/&nbsp;10</h3>
                 <p>
                     Maintained a sprint team happiness score average of 8 out of 10 while leading a team of
-                    senior software engineers &mdash; reflecting a consistent focus on psychological safety,
+                    senior software engineers and one junior developer &mdash; reflecting a consistent focus on psychological safety,
                     clear communication, and team growth.
                 </p>
                 <div class="ac-tags">
@@ -41,15 +40,16 @@
             <div class="ac-body">
                 <h3>Azure App Configuration Library</h3>
                 <p>
-                    Architected a .NET 8 C# class library with an extension method that allows a Web Application
-                    to register with Azure App Configuration using Event Subscriptions paired with Azure Service Bus
-                    to push cloud config updates to the application at runtime. Creates and deletes Azure Service Bus
-                    subscriptions on startup and shutdown &mdash; all via a single line of code on
-                    <code>WebApplicationBuilder</code> in <code>Program.cs</code>.
+                    Architected a .NET 10 class library that lets a web application pick up Azure App Configuration
+                    changes at runtime, without a restart, through Event Grid subscriptions and Azure Service Bus.
+                    The library creates and removes its Service Bus subscriptions on startup and shutdown, and a
+                    service adopts it with a single line on the <code>WebApplicationBuilder</code> in
+                    <code>Program.cs</code>.
                 </p>
                 <div class="ac-tags">
-                    <span class="skill-badge">.NET 8</span>
+                    <span class="skill-badge">.NET 10</span>
                     <span class="skill-badge">Azure App Configuration</span>
+                    <span class="skill-badge">Event Grid</span>
                     <span class="skill-badge">Azure Service Bus</span>
                     <span class="skill-badge">C#</span>
                 </div>
@@ -60,16 +60,51 @@
             <div class="ac-body">
                 <h3>One-Time Password System</h3>
                 <p>
-                    Developed a 6-character alphanumeric OTP system that integrates with an existing legacy
-                    Identity Server. Leverages Azure Functions and Azure Service Bus to handle code generation
-                    and delivery. New code built with .NET 8 and Blazor.
+                    Built a 6-character alphanumeric one-time password login flow on top of the legacy
+                    IdentityServer, using Azure Functions and Azure Service Bus to generate and deliver codes,
+                    with the new components written in .NET 8 and Blazor.
                 </p>
                 <div class="ac-tags">
                     <span class="skill-badge">.NET 8</span>
                     <span class="skill-badge">Blazor</span>
                     <span class="skill-badge">Azure Functions</span>
                     <span class="skill-badge">Azure Service Bus</span>
-                    <span class="skill-badge">Identity Server</span>
+                    <span class="skill-badge">IdentityServer</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="accomplishment-card">
+            <div class="ac-body">
+                <h3>Internal Developer Tools Platform</h3>
+                <p>
+                    Designed a shared .NET 10 / Blazor platform for internal developer tools and used AI-assisted
+                    development (Claude) to build tools on it, including a UAT and Production log search, an Azure
+                    App Configuration editor, a SQL-to-C# type mapper, Planning Poker, Sprint retrospectives and a
+                    C# What's New reference.
+                </p>
+                <div class="ac-tags">
+                    <span class="skill-badge">.NET 10</span>
+                    <span class="skill-badge">Blazor</span>
+                    <span class="skill-badge">Azure App Configuration</span>
+                    <span class="skill-badge secondary">AI-Assisted Development</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="accomplishment-card">
+            <div class="ac-body">
+                <h3>Sabre GDS Integrations</h3>
+                <p>
+                    Develop Sabre GDS integrations for corporate and government travel, including PNR voiding,
+                    segment cancellation, service fees and ticket parsing, along with event-driven processing on
+                    MassTransit and RabbitMQ.
+                </p>
+                <div class="ac-tags">
+                    <span class="skill-badge">C#</span>
+                    <span class="skill-badge">MassTransit</span>
+                    <span class="skill-badge">RabbitMQ</span>
+                    <span class="skill-badge secondary">Sabre</span>
                 </div>
             </div>
         </div>
